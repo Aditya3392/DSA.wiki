@@ -29,7 +29,7 @@
 
 [file3.txt](https://github.com/Aditya3392/DSA/files/11585603/file3.txt)
 
-8. Random Number Generation:-
+8.Random Number Generation:-
 
 [Random_no.txt](https://github.com/Aditya3392/DSA/files/11585722/Random_no.txt)
 
