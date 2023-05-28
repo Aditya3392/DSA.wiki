@@ -1,4 +1,4 @@
-#Welcome to the DSA wiki!
+#Welcome to the DSA wiki!//
 1.Matrix Multiplications using Pointers:-
 [Matrix_Mult.txt](https://github.com/Aditya3392/DSA/files/11585129/Matrix_Mult.txt)
 2.Find the duplicate numbers and Mod in an array:-
