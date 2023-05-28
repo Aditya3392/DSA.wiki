@@ -5,4 +5,6 @@
 [Duplicate_no.txt](https://github.com/Aditya3392/DSA/files/11585139/Duplicate_no.txt)
 3.Symmetric Matrix:-
 [Matri_Symmetry.txt](https://github.com/Aditya3392/DSA/files/11585161/Matri_Symmetry.txt)
-4.
+4.Linklist Operations:-
+[SLL_Operations.txt](https://github.com/Aditya3392/DSA/files/11585172/SLL_Operations.txt)
+5.
