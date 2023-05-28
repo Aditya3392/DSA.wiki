@@ -24,3 +24,8 @@
 6.Searching a word in a string:-
 
 [File1.txt](https://github.com/Aditya3392/DSA/files/11585585/File1.txt)
+
+7.Sorting Techniques:-
+
+[file3.txt](https://github.com/Aditya3392/DSA/files/11585603/file3.txt)
+
