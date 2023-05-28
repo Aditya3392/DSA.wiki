@@ -20,3 +20,6 @@
 5.Find the longest line:-
 
 [Files.txt](https://github.com/Aditya3392/DSA/files/11585557/Files.txt)
+
+6.Searching a word in a string:-
+[File1.txt](https://github.com/Aditya3392/DSA/files/11585585/File1.txt)
