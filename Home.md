@@ -45,12 +45,12 @@
 
 [AVL_tree.txt](https://github.com/Aditya3392/DSA/files/12141684/AVL_tree.txt)
 
-12.BSF
+12.BFS
 
 [bsf.txt](https://github.com/Aditya3392/DSA/files/12141727/bsf.txt)
 
 
-13.DSF
+13.DFS
 
 [DFS.txt](https://github.com/Aditya3392/DSA/files/12141701/DFS.txt)
 
