@@ -37,4 +37,35 @@
 
 [stack.txt](https://github.com/Aditya3392/DSA/files/11585743/stack.txt)
 
+10.Traversal Methods in tree
+
+[bst_traversal methods.txt](https://github.com/Aditya3392/DSA/files/12141676/bst_traversal.methods.txt)
+
+11.AVL Tree
+
+[AVL_tree.txt](https://github.com/Aditya3392/DSA/files/12141684/AVL_tree.txt)
+
+12.BSF
+
+[AVL_tree.txt](https://github.com/Aditya3392/DSA/files/12141695/AVL_tree.txt)
+
+13.DSF
+
+[DFS.txt](https://github.com/Aditya3392/DSA/files/12141701/DFS.txt)
+
+14.Level Traversal
+
+[Level_traversal.txt](https://github.com/Aditya3392/DSA/files/12141709/Level_traversal.txt)
+
+15.Dijkstra Algorithm
+
+[dijkstra.txt](https://github.com/Aditya3392/DSA/files/12141715/dijkstra.txt)
+
+
+
+
+
+
+
+
 
